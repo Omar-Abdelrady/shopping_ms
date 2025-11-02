@@ -1,0 +1,23 @@
+// node_modules
+node_modules
+
+// dist
+dist
+
+// build
+build
+
+// .env
+.env
+
+// .env.local
+.env.local
+
+// .env.development
+.env.development
+
+// .env.production
+.env.production
+
+// .env.test
+.env.test
